@@ -1,4 +1,4 @@
-# WalkPad Control
+# Hands Off
 
 A native macOS menu-bar app that watches the camera for a deliberately held hand gesture and sends
 FluidVoice's dictation shortcut, so you can toggle dictation hands-free from a walking pad.
